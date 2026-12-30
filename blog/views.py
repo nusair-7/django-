@@ -3,7 +3,7 @@ from django.shortcuts import render, get_object_or_404
 from .models import BlogPost
 
 def home(request):
-    return HttpResponse("Hello from your Django Quest app!")
+    return render(request, "blog/home.html")
 
 def blog_list(request):
     posts = BlogPost.objects.all().order_by("-created_at")
