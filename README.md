@@ -1,3 +1,15 @@
+<div align="center">
+
+# 🎉 Django Quest Complete!
+
+[![Quest Status: Completed](https://img.shields.io/badge/Quest%20Status-Completed-4caf50?style=for-the-badge&logo=django&logoColor=white)]()
+
+**You’ve successfully completed the entire Django Quest Workshop.**
+
+</div>
+
+---
+
 # 🚀 The Django Quest  
 Wellcome to Django Quest. Build Your First Django Project!
 
